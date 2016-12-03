@@ -11,7 +11,7 @@
   Download geogebra component from https://www.dropbox.com/sh/zjzc7kyfghycq5a/AACgtBBJt3Xid8c4izNKL9qwa?dl=0 <br>
   Unzip and copy to geometry.ostis/sc-web/client/static/common <br>
   Open geometry.ostis/sc-web/client/templates/components.html <br>
-  Add line: `<script type="text/javascript" charset="utf-8" src="/static/common/deployggb.js"></script>`
+  Add line: <br> `<script type="text/javascript" charset="utf-8" src="/static/common/deployggb.js"></script>`
 * cd geometry.ostis/scripts
 * Execute update drawings component script <br>
   ./update_component.sh
